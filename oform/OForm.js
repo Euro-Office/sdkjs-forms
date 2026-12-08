@@ -736,14 +736,14 @@
 	//--------------------------------------------------------export----------------------------------------------------
 	AscOForm.OForm = OForm;
 	//---------------------------------------------interface export-----------------------------------------------------
-	OForm.prototype['asc_getAllRoles']  = OForm.prototype.getAllRoles;
-	OForm.prototype['asc_addRole']      = OForm.prototype.addRole;
-	OForm.prototype['asc_removeRole']   = OForm.prototype.removeRole;
-	OForm.prototype['asc_editRole']     = OForm.prototype.editRole;
-	OForm.prototype['asc_moveUpRole']   = OForm.prototype.moveUpRole;
-	OForm.prototype['asc_moveDownRole'] = OForm.prototype.moveDownRole;
-	OForm.prototype['asc_haveRole']     = OForm.prototype.haveRole;
-	OForm.prototype['asc_getRole']      = OForm.prototype.getRoleSettings;
-	OForm.prototype['asc_canFillRole']  = OForm.prototype.canFillRole;
+	OForm.prototype['asc_getAllRoles']  = OForm.prototype.asc_getAllRoles  = OForm.prototype.getAllRoles;
+	OForm.prototype['asc_addRole']      = OForm.prototype.asc_addRole      = OForm.prototype.addRole;
+	OForm.prototype['asc_removeRole']   = OForm.prototype.asc_removeRole   = OForm.prototype.removeRole;
+	OForm.prototype['asc_editRole']     = OForm.prototype.asc_editRole     = OForm.prototype.editRole;
+	OForm.prototype['asc_moveUpRole']   = OForm.prototype.asc_moveUpRole   = OForm.prototype.moveUpRole;
+	OForm.prototype['asc_moveDownRole'] = OForm.prototype.asc_moveDownRole = OForm.prototype.moveDownRole;
+	OForm.prototype['asc_haveRole']     = OForm.prototype.asc_haveRole     = OForm.prototype.haveRole;
+	OForm.prototype['asc_getRole']      = OForm.prototype.asc_getRole      = OForm.prototype.getRoleSettings;
+	OForm.prototype['asc_canFillRole']  = OForm.prototype.asc_canFillRole  = OForm.prototype.canFillRole;
 	
 })(window);
